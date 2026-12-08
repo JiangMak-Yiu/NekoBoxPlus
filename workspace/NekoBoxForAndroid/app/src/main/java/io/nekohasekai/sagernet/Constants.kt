@@ -1,7 +1,7 @@
 package io.nekohasekai.sagernet
 
-const val CONNECTION_TEST_URL = "https://www.gstatic.com/generate_204"
-const val CONNECTION_GROUP_TEST_URL = "http://64.233.161.94/generate_204"
+const val CONNECTION_TEST_URL = "http://cp.cloudflare.com/generate_204"
+const val CONNECTION_GROUP_TEST_URL = "http://cp.cloudflare.com/generate_204"
 const val CONNECTION_IP_RESOLVE_URL = "https://ipv4.ipleak.net/json/"
 
 object Key {
