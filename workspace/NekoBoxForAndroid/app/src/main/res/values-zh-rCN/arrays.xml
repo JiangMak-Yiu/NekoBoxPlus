@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string-array name="traffic_fragmentation_entry">
+        <string-array name="traffic_fragmentation_entry">
         <item>@string/traffic_fragmentation_none</item>
         <item>starifly</item>
         <item>Exclave</item>
         <item>ByeDPI</item>
     </string-array>
 
-    <string-array name="masterdnsvpn_resolver_balancing_entry">
-        <item>循环赛</item>
-        <item>随机的</item>
-        <item>最小损失</item>
+        <string-array name="masterdnsvpn_resolver_balancing_entry">
+        <item>轮询</item>
+        <item>随机</item>
+        <item>最小丢包</item>
         <item>最低延迟</item>
-        <item>混合分数</item>
-        <item>丢失然后延迟</item>
-        <item>最小损失顶部随机</item>
-        <item>最小损失顶级循环赛</item>
+        <item>综合评分</item>
+        <item>先丢包后延迟</item>
+        <item>最小丢包优先随机</item>
+        <item>最小丢包优先轮询</item>
     </string-array>
 
-    <string-array name="masterdnsvpn_compression_entry">
-        <item>离开</item>
+        <string-array name="masterdnsvpn_compression_entry">
+        <item>关闭</item>
         <item>ZSTD</item>
         <item>LZ4</item>
         <item>ZLIB</item>
     </string-array>
 
-    <string-array name="masterdnsvpn_encryption_method_entry">
+        <string-array name="masterdnsvpn_encryption_method_entry">
         <item>无</item>
         <item>XOR</item>
         <item>ChaCha20</item>
@@ -35,27 +35,27 @@
         <item>AES-256-GCM</item>
     </string-array>
 
-    <string-array name="route_network_type_entry">
+        <string-array name="route_network_type_entry">
         <item>无线上网</item>
         <item>@string/cellular</item>
         <item>以太网</item>
         <item>@string/routing_region_other</item>
     </string-array>
 
-    <string-array name="route_protocol_entry">
-        <item>TCP 和 UDP</item>
+        <string-array name="route_protocol_entry">
+        <item>TCP 与 UDP</item>
         <item>TCP</item>
         <item>UDP</item>
     </string-array>
 
-    <string-array name="route_sniff_protocol_entry">
+        <string-array name="route_sniff_protocol_entry">
         <item>@string/not_set</item>
         <item>HTTP</item>
         <item>TLS</item>
         <item>QUIC</item>
         <item>STUN</item>
         <item>DNS</item>
-        <item>BT</item>
+        <item>BitTorrent</item>
         <item>DTLS</item>
         <item>SSH</item>
         <item>RDP</item>
@@ -63,18 +63,18 @@
         <item>@string/route_protocol_custom</item>
     </string-array>
 
-    <string-array name="networks_entry">
+        <string-array name="networks_entry">
         <item>TCP</item>
         <item>KCP</item>
         <item>WebSocket</item>
         <item>HTTP/2</item>
         <item>QUIC</item>
         <item>gRPC</item>
-        <item>HTTP升级</item>
+        <item>HTTP 升级</item>
         <item>XHTTP</item>
     </string-array>
 
-    <string-array name="kcp_headers_entry">
+        <string-array name="kcp_headers_entry">
         <item>@string/none</item>
         <item>SRTP</item>
         <item>uTP</item>
@@ -84,32 +84,32 @@
         <item>DNS</item>
     </string-array>
 
-    <string-array name="xhttp_mode_entry">
-        <item>汽车</item>
+        <string-array name="xhttp_mode_entry">
+        <item>自动</item>
         <item>Packet up</item>
         <item>Stream up</item>
         <item>Stream one</item>
     </string-array>
 
-    <string-array name="xhttp_uplink_data_placement_entry">
-        <item>默认 (body)</item>
+        <string-array name="xhttp_uplink_data_placement_entry">
+        <item>默认（body）</item>
         <item>Header</item>
         <item>Cookie</item>
     </string-array>
 
-    <string-array name="xhttp_session_placement_entry">
-        <item>默认 (path)</item>
+        <string-array name="xhttp_session_placement_entry">
+        <item>默认（path）</item>
         <item>Header</item>
         <item>Query</item>
         <item>Cookie</item>
     </string-array>
 
-    <string-array name="xhttp_padding_method_entry">
-        <item>默认 (repeat-X)</item>
+        <string-array name="xhttp_padding_method_entry">
+        <item>默认（repeat-X）</item>
         <item>Tokenish (Huffman)</item>
     </string-array>
 
-    <string-array name="xhttp_x_padding_placement_entry">
+        <string-array name="xhttp_x_padding_placement_entry">
         <item>默认</item>
         <item>queryInHeader</item>
         <item>Header</item>
@@ -119,8 +119,8 @@
         <item>Body</item>
     </string-array>
 
-    <string-array name="xhttp_uplink_http_method_entry">
-        <item>默认 (POST)</item>
+        <string-array name="xhttp_uplink_http_method_entry">
+        <item>默认（POST）</item>
         <item>GET</item>
         <item>PUT</item>
         <item>PATCH</item>
@@ -128,83 +128,83 @@
         <item>OPTIONS</item>
     </string-array>
 
-    <string-array name="xhttp_seq_placement_entry">
+        <string-array name="xhttp_seq_placement_entry">
         <item>默认 (path)</item>
         <item>Header</item>
         <item>Query</item>
         <item>Cookie</item>
     </string-array>
 
-    <string-array name="trojan_go_networks_entry">
+        <string-array name="trojan_go_networks_entry">
         <item>@string/none</item>
         <item>WebSocket</item>
     </string-array>
 
-    <string-array name="trojan_go_security_entry">
+        <string-array name="trojan_go_security_entry">
         <item>@string/none</item>
         <item>Shadowsocks</item>
     </string-array>
 
-    <string-array name="vmess_encryption_entry">
+        <string-array name="vmess_encryption_entry">
         <item>ChaCha20-Poly1305</item>
         <item>AES-128-GCM</item>
-        <item>汽车</item>
+        <item>自动</item>
         <item>@string/none</item>
-        <item>零</item>
+        <item>Zero</item>
     </string-array>
 
-    <string-array name="transport_layer_encryption_entry">
+        <string-array name="transport_layer_encryption_entry">
         <item>@string/none</item>
         <item>TLS</item>
         <item>REALITY</item>
     </string-array>
 
-    <string-array name="notification_entry">
+        <string-array name="notification_entry">
         <item>@string/disable</item>
-        <item>500毫秒</item>
-        <item>1秒</item>
-        <item>3秒</item>
-        <item>10秒</item>
+        <item>500 ms</item>
+        <item>1 秒</item>
+        <item>3 秒</item>
+        <item>10 秒</item>
     </string-array>
 
-    <string-array name="naive_proto_entry">
+        <string-array name="naive_proto_entry">
         <item>HTTPS</item>
         <item>QUIC</item>
     </string-array>
 
-    <string-array name="hysteria_auth_type">
+        <string-array name="hysteria_auth_type">
         <item>@string/plugin_disabled</item>
         <item>String</item>
         <item>Base64</item>
     </string-array>
 
-    <string-array name="tun_implementation">
+        <string-array name="tun_implementation">
         <item>gVisor</item>
         <item>系统</item>
         <item>混合</item>
     </string-array>
 
-    <string-array name="hysteria_protocol">
+        <string-array name="hysteria_protocol">
         <item>UDP</item>
         <item>FakeTCP（需要 root）</item>
         <item>WeChat Video</item>
     </string-array>
 
-    <string-array name="packet_encoding_entry">
+        <string-array name="packet_encoding_entry">
         <item>@string/none</item>
-        <item>包</item>
+        <item>Packet</item>
         <item>XUDP</item>
     </string-array>
 
-    <string-array name="dns_network_entry">
-        <item>汽车</item>
-        <item>首选 IPv6</item>
-        <item>首选 IPv4</item>
+        <string-array name="dns_network_entry">
+        <item>自动</item>
+        <item>优先 IPv6</item>
+        <item>优先 IPv4</item>
         <item>仅 IPv4</item>
         <item>仅 IPv6</item>
     </string-array>
 
-    <string-array name="utls_fingerprint_entry">
+        <string-array name="utls_fingerprint_entry">
         <item></item>
         <item>Chrome</item>
         <item>Firefox</item>
@@ -214,7 +214,7 @@
         <item>QQ</item>
         <item>iOS</item>
         <item>Android</item>
-        <item>随机的</item>
+        <item>随机</item>
         <item>随机化</item>
         <item>Golang</item>
         <item>Custom</item>
@@ -271,7 +271,7 @@
         <item>QQ_11_1</item>
     </string-array>
 
-    <string-array name="adblock_https_fingerprint_entry">
+        <string-array name="adblock_https_fingerprint_entry">
         <item>@string/none</item>
         <item>Chrome</item>
         <item>Firefox</item>
@@ -281,7 +281,7 @@
         <item>QQ</item>
         <item>iOS</item>
         <item>Android</item>
-        <item>随机的</item>
+        <item>随机</item>
         <item>随机化</item>
         <item>Golang</item>
         <item>Custom</item>
@@ -338,31 +338,31 @@
         <item>QQ_11_1</item>
     </string-array>
 
-    <string-array name="trusttunnel_protocol_entry">
+        <string-array name="trusttunnel_protocol_entry">
         <item>HTTPS</item>
         <item>首选 QUIC</item>
         <item>强制 QUIC</item>
     </string-array>
 
-    <string-array name="trusttunnel_cronet_stack_entry">
+        <string-array name="trusttunnel_cronet_stack_entry">
         <item>否</item>
-        <item>对于 HTTPS</item>
-        <item>对于 QUIC</item>
-        <item>对于 HTTPS 和 QUIC</item>
+        <item>仅 HTTPS</item>
+        <item>仅 QUIC</item>
+        <item>HTTPS 和 QUIC</item>
     </string-array>
 
-    <string-array name="tuic_udp_relay_mode_entry">
+        <string-array name="tuic_udp_relay_mode_entry">
         <item>Native</item>
         <item>QUIC</item>
     </string-array>
 
-    <string-array name="tuic_congestion_controller_entry">
+        <string-array name="tuic_congestion_controller_entry">
         <item>CUBIC</item>
         <item>New Reno</item>
         <item>BBR</item>
     </string-array>
 
-    <string-array name="log_level_entry">
+        <string-array name="log_level_entry">
         <item>@string/none</item>
         <item>Panic</item>
         <item>Fatal</item>
@@ -370,33 +370,91 @@
         <item>警告</item>
         <item>信息</item>
         <item>调试</item>
-        <item>痕迹</item>
+        <item>跟踪</item>
     </string-array>
 
-    <string-array name="tun_unrecognized_traffic_mode">
-        <item>堵塞</item>
-        <item>正常：直接，旁路：阻止</item>
+        <string-array name="tun_unrecognized_traffic_mode">
+        <item>拦截</item>
+        <item>正常：直连，绕过：拦截</item>
         <item>无代理（直接）</item>
         <item>始终代理</item>
         <item>不保护 TUN</item>
     </string-array>
 
-    <string-array name="tun_system_dns_traffic_mode">
-        <item>正常：代理，绕过：直接</item>
-        <item>代理人</item>
+        <string-array name="tun_system_dns_traffic_mode">
+        <item>正常：代理，绕过：直连</item>
+        <item>代理</item>
         <item>直接（DNS 泄漏！）</item>
     </string-array>
 
-    <string-array name="snell_obfs_modes_entry">
+        <string-array name="snell_obfs_modes_entry">
         <item>无</item>
         <item>HTTP</item>
         <item>TLS</item>
     </string-array>
 
-    <string-array name="snell_network_entry">
-        <item>汽车</item>
+        <string-array name="snell_network_entry">
+        <item>自动</item>
         <item>TCP</item>
         <item>UDP</item>
+    </string-array>
+
+
+    <string-array name="xhttp_congestion_controller_entry">
+        <item>默认（BBR）</item>
+        <item>BBR</item>
+        <item>CUBIC</item>
+        <item>Reno</item>
+    </string-array>
+
+    <string-array name="dns_reject_method_entry">
+        <item>默认</item>
+        <item>丢弃</item>
+        <item>回复</item>
+    </string-array>
+
+    <string-array name="snell_v6_modes_entry">
+        <item>默认</item>
+        <item>不整形</item>
+        <item>不安全原始</item>
+    </string-array>
+
+    <string-array name="hysteria2_ip_versions_entry">
+        <item>自动</item>
+        <item>IPv4</item>
+        <item>IPv6</item>
+    </string-array>
+
+    <string-array name="proxy_protocol_entry">
+        <item>禁用</item>
+        <item>PROXY 协议 v1</item>
+        <item>PROXY 协议 v2</item>
+    </string-array>
+
+    <string-array name="reality_hybrid_entries">
+        <item>不修改</item>
+        <item>追加到不支持项</item>
+        <item>不支持项转为 Chrome</item>
+    </string-array>
+
+    <string-array name="mieru_mux_level_entry">
+        <item>多路复用：默认</item>
+        <item>多路复用：关闭</item>
+        <item>多路复用：低</item>
+        <item>多路复用：中</item>
+        <item>多路复用：高</item>
+    </string-array>
+
+    <string-array name="mieru_handshake_mode_entry">
+        <item>握手：默认</item>
+        <item>握手：标准</item>
+        <item>握手：不等待</item>
+    </string-array>
+
+    <string-array name="domain_strategy">
+        <item>保持原样</item>
+        <item>IP 不匹配时</item>
+        <item>IP 按需</item>
     </string-array>
 
 </resources>
