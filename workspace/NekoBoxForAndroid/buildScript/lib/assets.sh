@@ -26,14 +26,21 @@ fi
 
 cd "$STAGING_DIR"
 
+# 无认证的 api.github.com 请求在共享 CI runner 上经常被限流（HTTP 403），
+# 有 GITHUB_TOKEN 时带上认证头。
+GH_AUTH=()
+if [ -n "${GITHUB_TOKEN:-}" ]; then
+  GH_AUTH=(-H "Authorization: Bearer ${GITHUB_TOKEN}")
+fi
+
 get_latest_release() {
-  curl --fail --location --silent --show-error \
+  curl --fail --location --silent --show-error "${GH_AUTH[@]}" \
     "https://api.github.com/repos/$1/releases/latest" |
     jq -er '.tag_name'
 }
 
 get_latest_release_json() {
-  curl --fail --location --silent --show-error \
+  curl --fail --location --silent --show-error "${GH_AUTH[@]}" \
     "https://api.github.com/repos/$1/releases/latest"
 }
 
@@ -50,7 +57,7 @@ curl -fLSsO "https://github.com/soffchen/sing-geosite/releases/download/$VERSION
 xz -9 --lzma2=dict=4MiB geosite.db
 
 THRONE_RULESET_SHA="$(
-  curl --fail --location --silent --show-error \
+  curl --fail --location --silent --show-error "${GH_AUTH[@]}" \
     "https://api.github.com/repos/throneproj/routeprofiles/commits/rule-set" |
     jq -er '.sha'
 )"
